@@ -158,7 +158,7 @@ brew install gcc make sdl2
 **Build and run**:
 ```bash
 git clone https://github.com/yawamomensah/3dgraphicsengine.git
-cd 3d-software-renderer
+cd 3dgraphicsengine
 make
 make run
 ```
